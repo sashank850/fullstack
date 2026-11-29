@@ -1,0 +1,306 @@
+
+/* =====================================
+   STUDYHUB - MODERN WEBSITE DESIGN
+===================================== */
+
+/* 1. RESET AND GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f6fc;
+    color: #252b42;
+    line-height: 1.7;
+}
+
+/* 2. HEADER */
+
+header {
+    background: linear-gradient(135deg, #17153b, #4936a8);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #d6d3ff;
+    font-size: 17px;
+}
+
+/* 3. NAVIGATION - FLEXBOX */
+
+nav {
+    background: #ffffff;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    padding: 18px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+nav a {
+    color: #292747;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #7356df;
+    transform: translateY(-3px);
+}
+
+/* 4. MAIN WEBSITE LAYOUT - GRID */
+
+main {
+    max-width: 1200px;
+    margin: 45px auto;
+    padding: 20px;
+
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(250px, 1fr);
+    gap: 28px;
+}
+
+/* 5. WELCOME SECTION */
+
+.welcome {
+    grid-column: 1 / -1;
+    background: linear-gradient(120deg, #7057df, #9b6be8);
+    color: white;
+    padding: 65px 30px;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(112, 87, 223, 0.2);
+}
+
+.welcome h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    font-size: 17px;
+    color: #f0ebff;
+}
+
+/* 6. COURSES SECTION - CSS GRID */
+
+#courses {
+    grid-column: 1 / -1;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+#courses h2 {
+    grid-column: 1 / -1;
+    font-size: 26px;
+    color: #292747;
+    margin-bottom: 5px;
+}
+
+#courses article {
+    background: white;
+    padding: 30px 24px;
+    border-radius: 15px;
+    border: 1px solid #eceaf8;
+    box-shadow: 0 5px 20px rgba(35, 30, 80, 0.05);
+    transition: all 0.3s ease;
+}
+
+#courses article:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(112, 87, 223, 0.15);
+    border-color: #a99af0;
+}
+
+#courses article h3 {
+    color: #7255d8;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+#courses article p {
+    color: #73758b;
+    font-size: 14px;
+}
+
+/* 7. RESOURCES SECTION */
+
+#resources {
+    grid-column: 1;
+    grid-row: 3;
+
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(35, 30, 80, 0.05);
+}
+
+#resources h2 {
+    color: #292747;
+    margin-bottom: 18px;
+    font-size: 24px;
+}
+
+#resources ul {
+    padding-left: 22px;
+}
+
+#resources li {
+    color: #62647a;
+    margin-bottom: 12px;
+}
+
+/* 8. TUTORIAL SECTION */
+
+#tutorials {
+    grid-column: 1;
+    grid-row: 4;
+
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(35, 30, 80, 0.05);
+}
+
+#tutorials h2 {
+    color: #292747;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+#tutorials p {
+    color: #73758b;
+}
+
+/* 9. SIDEBAR */
+
+aside {
+    grid-column: 2;
+    grid-row: 3 / span 2;
+
+    background: linear-gradient(160deg, #27204e, #4936a8);
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 22px rgba(50, 35, 110, 0.15);
+}
+
+aside h2 {
+    font-size: 23px;
+    margin-bottom: 18px;
+    color: #ffffff;
+}
+
+aside p {
+    color: #ded9ff;
+    font-size: 15px;
+}
+
+/* 10. FOOTER */
+
+footer {
+    background: #17153b;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 45px;
+}
+
+footer p {
+    font-size: 14px;
+    color: #c9c5e8;
+}
+
+/* 11. TABLET RESPONSIVENESS */
+
+@media screen and (max-width: 900px) {
+
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    #courses {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #resources,
+    #tutorials,
+    aside {
+        grid-column: 1;
+        grid-row: auto;
+    }
+}
+
+/* 12. MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 35px 15px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    main {
+        margin: 20px auto;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .welcome {
+        padding: 40px 18px;
+    }
+
+    .welcome h2 {
+        font-size: 26px;
+    }
+
+    #courses {
+        grid-template-columns: 1fr;
+    }
+
+    #courses h2 {
+        font-size: 23px;
+    }
+
+    #resources,
+    #tutorials,
+    aside {
+        padding: 22px;
+    }
+
+    footer {
+        margin-top: 25px;
+    }
+}
